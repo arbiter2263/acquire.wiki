@@ -1,0 +1,5 @@
+| Use Case 3:<br>Drawing tile end of turn            |                                                                                                                                            |
+|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+|                                                    | 1. System checks if user has any unplayable tiles<br>allows user to discard                                                                |
+| 2. Player chooses to discards <br>unplayable tiles |                                                                                                                                            |
+|                                                    | 3. System discards unplayable tiles, system deals<br>fresh tiles equal to the number of discarded + 1<br>(which is the 1 to end the turn). |
