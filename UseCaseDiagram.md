@@ -1,1 +1,1 @@
-![Use Case Diagram](/ucdiagram.md "Use Case Diagram")
+![Use Case Diagram](/ucdiagram.png "Use Case Diagram")
