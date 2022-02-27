@@ -1,1 +1,1 @@
-![Use Case Diagram](C:\ucdiagram.png "Use Case Diagram")
+![Use Case Diagram](~/acquire.wiki/ucdiagram.md "Use Case Diagram")
