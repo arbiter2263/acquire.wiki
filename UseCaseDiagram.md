@@ -1,1 +1,1 @@
-![Use Case Diagram](~/acquire.wiki/ucdiagram.md "Use Case Diagram")
+![Use Case Diagram](/ucdiagram.md "Use Case Diagram")
