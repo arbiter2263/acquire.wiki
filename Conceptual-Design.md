@@ -1,1 +1,1 @@
-![Conceptual Class Diagram](images/canceptual_class_diagram.png "Conceptual Class Diagram")
+![Conceptual Class Diagram](images/conceptual_class_diagram.png "Conceptual Class Diagram")
