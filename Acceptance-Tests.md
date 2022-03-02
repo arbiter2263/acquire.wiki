@@ -30,7 +30,7 @@
 	GIVEN The game has been created and launched 
 	WHEN The player plays a tile in an invalid location 
 	THEN The systems informs the user that that tile cannot be played there
-* USE CASE 2a
+# USE CASE 2a
 	GIVEN A player plays a tile to a valid location 
 	WHEN A tile is played that would expand an existing corporation
 	THEN The system expands the corporation and increments stock values
