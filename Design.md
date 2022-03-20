@@ -2,9 +2,9 @@
 ### Use Case 1
 ![Use Case 1](images/SequenceDiagramUseCase1.png "Use Case 1")
 ### Use Case 2 : Placed Tile
-![Use Case 2 : Placed Tile](images/SequenceDiagramUseCase2_Placed Tile.png "Use Case 2 : Placed Tile")
+![Use Case 2 : Placed Tile](images/SequenceDiagramUseCase2_PlacedTile.png "Use Case 2 : Placed Tile")
 ### Use Case 2 : Tile Formed Nothing
-![Use Case 2 : Tile Formed Nothing](images/SequenceDiagramUseCase2_Tile Formed Nothing.png "Use Case 2 : Tile Formed Nothing")
+![Use Case 2 : Tile Formed Nothing](images/SequenceDiagramUseCase2_TileFormedNothing.png "Use Case 2 : Tile Formed Nothing")
 ### Use Case 2 : Corporation Formed
 ![Use Case 2 : Corporation Formed](images/SequenceDiagramUseCase2_CorpFormed.png "Use Case 2 : Corporation Formed")
 ### Use Case 2 : Corporation Expanded
