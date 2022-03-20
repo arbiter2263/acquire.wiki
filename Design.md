@@ -26,3 +26,35 @@
 ![Implementation Class Diagram](images/ClassDiagram.png "Implementation Class Diagram")
 
 # UI Design
+### Main Screen
+![Main Screen](images/UI/UI_MainScreen.png "Main Screen")
+### Setup Game
+![Setup Game](images/UI/UI_Setup_Game.png "Setup Game")
+### First Player Determined
+![First Player Determined](images/UI/UI_FirstPlayerDetermined.png "Buy Stocks")
+### Your Turn
+![Your Turn](images/UI/UI_YourTurn.png "Your Turn")
+### Gameboard
+![Gameboard](images/UI/UI_Gameboard.png "Gameboard")
+### Merger Tile
+![Merger Tile](images/UI/UI_Merger Tile.png "Merger Tile")
+### Merger Tile Confirmation
+![Merger Tile Confirmation](images/UI/UI_MergerTileConfirmation.png "Merger Tile Confirmation")
+### Sell Trade Hold
+![Sell Trade Hold](images/UI/UI_SellTradeHold.png "Sell Trade Hold")
+### Sell Window
+![Sell Window](images/UI/UI_SellWindow.png "Sell Window")
+### Trade Window
+![Trade Window](images/UI/UI_TradeWindow.png "Trade Window")
+### Hold Window
+![Hold Window](images/UI/UI_HoldWindow.png "Hold Window")
+### Buy Stocks
+![Buy Stocks](images/UI/UI_BuyStocks.png "Buy Stocks")
+### Owned Stocks
+![Owned Stocks](images/UI/UI_OwnedStocks.png "Owned Stocks")
+### Help Screen
+![Help](images/UI/UI_Help.png "Help Screen")
+### Hint Screen
+![Hint](images/UI/UI_Hint.png "Hint Screen")
+### Other Players' Stats
+![Other Player's Stats](images/UI/UI_OtherPLayersStats.png "Other Players' Stats")
