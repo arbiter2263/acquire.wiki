@@ -57,4 +57,4 @@
 ### Hint Screen
 ![Hint](images/UI/UI_Hint.png "Hint Screen")
 ### Other Players' Stats
-![Other Player's Stats](images/UI/UI_OtherPLayersStats.png "Other Players' Stats")
+![Other Player's Stats](images/UI/UI_OtherPlayersStats.png "Other Players' Stats")
