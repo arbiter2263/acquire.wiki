@@ -29,17 +29,17 @@
 ### Main Screen
 ![Main Screen](images/UI/UI_MainScreen.png "Main Screen")
 ### Setup Game
-![Setup Game](images/UI/UI_Setup_Game.png "Setup Game")
+![Setup Game](images/UI/UI_SetupGame.png "Setup Game")
 ### First Player Determined
 ![First Player Determined](images/UI/UI_FirstPlayerDetermined.png "Buy Stocks")
 ### Your Turn
 ![Your Turn](images/UI/UI_YourTurn.png "Your Turn")
 ### Gameboard
 ![Gameboard](images/UI/UI_Gameboard.png "Gameboard")
-### Merger Tile
-![Merger Tile](images/UI/UI_Merger Tile.png "Merger Tile")
-### Merger Tile Confirmation
-![Merger Tile Confirmation](images/UI/UI_MergerTileConfirmation.png "Merger Tile Confirmation")
+### Merger Tie
+![Merger Tie](images/UI/UI_MergerTie.png "Merger Tie")
+### Merger Tie Confirmation
+![Merger Tie Confirmation](images/UI/UI_MergerTieConfirmation.png "Merger Tie Confirmation")
 ### Sell Trade Hold
 ![Sell Trade Hold](images/UI/UI_SellTradeHold.png "Sell Trade Hold")
 ### Sell Window
