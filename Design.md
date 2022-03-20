@@ -1,3 +1,5 @@
+# Design Patterns
+
 # Sequence Diagrams
 ### Use Case 1
 ![Use Case 1](images/SequenceDiagramUseCase1.png "Use Case 1")
