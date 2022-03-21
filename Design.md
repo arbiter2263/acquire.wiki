@@ -1,13 +1,13 @@
 # Design Patterns
 
 ## Singleton patterns: 
-Several classes/objects will be implemented as singletons.  The reasoning behind this is that we do not need several instances of certain objects such as the User Interface, gameboard, or the system.
+Several classes/objects will be implemented as singletons.  This is done since there are some objects - such as the Gameboard, and System - that will only ever need a single instance. Furthermore, having multiple instance of these classes could lead to a loss of data integrity, so implementing them as singletons will help prevent this.
 
 ## Façade pattern:
-Implementing the façade pattern will keep the user interface from having unnecessary access to the data/logic on the backend.
+Implementing the façade pattern will keep the user interface from having unnecessary access to both the data and logic on the back-end and help to ensure data integrity.
 
 ## Chain of responsibility:
-Chain of responsibility will be implemented to reduce coupling among the classes and avoid having classes with unnecessary methods.
+The Chain of Responsibility pattern is implemented to reduce coupling among all classes and to avoid having classes with unnecessary methods. This will also help with the ease of actual class implementation and more efficient programming.
 
 # Sequence Diagrams
 ### Use Case 1
