@@ -37,6 +37,20 @@ The Chain of Responsibility pattern is implemented to reduce coupling among all 
 ![Implementation Class Diagram](images/ClassDiagram.png "Implementation Class Diagram")
 
 # UI Design
+## Design Patterns
+### Balance
+Elements on each screen are placed at symmetrical points and pages tend to mirror their other side.
+
+### Proportion
+Elements of the main focus on each page tend to be larger than the accompanying, less 'important' elements.
+
+### Repetition
+The color scheme and symbol layout is consistent throughout all screens.
+ 
+### Whitespace
+All pages follow a minimalistic approach and most have a fair amount of whitespace, to ensure uncluttered, easy-to-parse screens.
+
+## Wireframes
 ### Main Screen
 ![Main Screen](images/UI/UI_MainScreen.png "Main Screen")
 ### Setup Game
