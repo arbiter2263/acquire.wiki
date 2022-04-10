@@ -23,7 +23,7 @@
 ![Use Case 6](images/SequenceDiagramUseCase6.png "Use Case 6")
 
 # Implementation Class Diagram
-![Implementation Class Diagram](images/ClassDiagram.png "Implementation Class Diagram")
+![Implementation Class Diagram](images/ClassDiagramV2.png "Implementation Class Diagram")
 
 # UI Design
 ### Main Screen
